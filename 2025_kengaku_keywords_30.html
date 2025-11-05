@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>建学の精神（大学）キーワード30</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f9fafb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      text-align: center;
+      background: white;
+      padding: 2rem;
+      border-radius: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      max-width: 500px;
+      width: 90%;
+    }
+    .keyword {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 2rem;
+      padding: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 1rem;
+      background: #fff;
+    }
+    button {
+      font-size: 1.2rem;
+      padding: 0.75rem 2rem;
+      border: none;
+      border-radius: 1rem;
+      background-color: #3b82f6;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>建学の精神（大学）キーワード30</h1>
+    <div id="keyword" class="keyword">クリックして表示</div>
+    <button onclick="showKeyword()">キーワードを表示</button>
+  </div>
+
+  <script>
+    const keywords = [
+      '人間','社会','貢献','精神','学問','地域','国際','自由','創造','技術',
+      '愛','平和','自立','生命','真理','健康','共生','文化','信頼','責任',
+      '奉仕','探究','科学','向上','倫理','思考','自己','産業','自然','芸術'
+    ];
+    let remaining = [...keywords];
+
+    function showKeyword() {
+      if (remaining.length === 0) {
+        document.getElementById('keyword').innerText = 'すべてのキーワードを表示しました';
+        return;
+      }
+      const index = Math.floor(Math.random() * remaining.length);
+      const word = remaining.splice(index, 1)[0];
+      document.getElementById('keyword').innerText = word;
+    }
+  </script>
+</body>
+</html>
